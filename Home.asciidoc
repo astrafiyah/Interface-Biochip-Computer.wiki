@@ -1,0 +1,3 @@
+Welcome to the Interface-Biochip-Computer wiki!
+
+<div style="height:300px; overflow:auto; background:white;">{{Special:Recentchanges/500,hideliu,hidepatrolled}} </div>
